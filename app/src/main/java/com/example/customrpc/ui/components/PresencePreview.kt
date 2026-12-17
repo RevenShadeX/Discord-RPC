@@ -94,15 +94,16 @@ fun PresencePreview(
 
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = DiscordDarkSecondary), // Discord Card Dark
-        shape = RoundedCornerShape(8.dp)
+        colors = CardDefaults.cardColors(containerColor = RvnxSurface), // RVNX preview surface
+        shape = RoundedCornerShape(18.dp)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
                 text = typeText.uppercase(),
-                fontSize = 12.sp,
+                fontSize = 10.sp,
                 fontWeight = FontWeight.Black,
-                color = Color.White.copy(alpha = 0.7f)
+                color = DiscordDarkPrimary,
+                letterSpacing = 1.3.sp
             )
             
             Spacer(modifier = Modifier.height(8.dp))
