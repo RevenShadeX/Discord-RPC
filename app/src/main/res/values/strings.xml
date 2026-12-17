@@ -84,12 +84,12 @@
     <string name="label_tagline2">Simple, lightweight, persistent.</string>
     <string name="btn_visit_repo">Visit Repository</string>
     <string name="btn_support_dev">Support the Developer</string>
-    <string name="about_desc">Keep your Discord Presence Alive.\nSimple, Lightweight, Persistent.</string>
+    <string name="about_desc">Keep your Discord Presence Alive. Simple, Lightweight, Persistent.</string>
     <string name="btn_back">Back</string>
 
     <!-- Token Guide Dialog -->
     <string name="dialog_guide_title">How to Get Token</string>
-    <string name="dialog_guide_msg">1. Open Discord Web/PC.\n2. Ctrl+Shift+I -&gt; Network.\n3. Type '/api/' in filter.\n4. Send a chat message.\n5. Copy the authorization header value.</string>
+    <string name="dialog_guide_msg">1. Open Discord Web or PC. 2. Open Developer Tools and select Network. 3. Type /api/ in the filter. 4. Send a chat message. 5. Copy the authorization header value.</string>
     <string name="btn_open_login">Open Login</string>
     <string name="btn_close">Close</string>
 
