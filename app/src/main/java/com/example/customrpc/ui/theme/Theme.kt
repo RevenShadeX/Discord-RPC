@@ -9,15 +9,17 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalView
 import androidx.core.view.WindowCompat
 
-// RVNX's original visual palette: near-black surfaces with a restrained crimson accent.
-val DiscordDarkBackground = Color(0xFF08080A)
-val DiscordDarkPrimary = Color(0xFFAE1843)
-val DiscordDarkSecondary = Color(0xFF191319)
-val DiscordDarkText = Color(0xFFF7F2F5)
-val DiscordDarkTextMuted = Color(0xFFB1A4B1)
-val DiscordGreen = Color(0xFF23A559)
-val DiscordYellow = Color(0xFFF0B232)
-val DiscordRed = Color(0xFFDA373C)
+// RVNX visual system: graphite surfaces, muted crimson accents and high-contrast text.
+val DiscordDarkBackground = Color(0xFF09090C)
+val DiscordDarkPrimary = Color(0xFFE23B64)
+val DiscordDarkSecondary = Color(0xFF17171D)
+val DiscordDarkText = Color(0xFFF5F3F5)
+val DiscordDarkTextMuted = Color(0xFF9C9AA5)
+val DiscordGreen = Color(0xFF38D996)
+val DiscordYellow = Color(0xFFFFC46B)
+val DiscordRed = Color(0xFFFF5470)
+val RvnxSurface = Color(0xFF202027)
+val RvnxStroke = Color(0xFF303039)
 
 private val DarkColorScheme = darkColorScheme(
     primary = DiscordDarkPrimary,
@@ -41,14 +43,12 @@ fun CustomRPCTheme(
     if (!view.isInEditMode) {
         SideEffect {
             val window = (view.context as Activity).window
+            window.statusBarColor = DiscordDarkBackground.hashCode().let { android.graphics.Color.rgb(9, 9, 12) }
+            window.navigationBarColor = android.graphics.Color.rgb(9, 9, 12)
             val controller = WindowCompat.getInsetsController(window, view)
-            controller.isAppearanceLightStatusBars = !darkTheme
-            controller.isAppearanceLightNavigationBars = !darkTheme
+            controller.isAppearanceLightStatusBars = false
+            controller.isAppearanceLightNavigationBars = false
         }
     }
-
-    MaterialTheme(
-        colorScheme = DarkColorScheme,
-        content = content
-    )
+    MaterialTheme(colorScheme = DarkColorScheme, content = content)
 }
