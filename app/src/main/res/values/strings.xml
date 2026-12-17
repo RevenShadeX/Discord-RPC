@@ -10,7 +10,7 @@
     <string name="btn_token_guide">How to get Token?</string>
     <string name="msg_enter_token">Please enter a token</string>
     <string name="msg_token_saved">Token Retrieved &amp; Saved!</string>
-    <string name="msg_sniffing">Sniffing 'Authorization' header...</string>
+    <string name="msg_sniffing">Sniffing &apos;Authorization&apos; header...</string>
 
     <!-- Dashboard View -->
     <string name="title_dashboard">Dashboard</string>
@@ -89,7 +89,7 @@
 
     <!-- Token Guide Dialog -->
     <string name="dialog_guide_title">How to Get Token</string>
-    <string name="dialog_guide_msg">1. Open Discord Web/PC.\n2. Ctrl+Shift+I -&gt; Network.\n3. Type '/api/' in filter.\n4. Send a chat message.\n5. Copy the 'authorization' header value.</string>
+    <string name="dialog_guide_msg">1. Open Discord Web/PC.\n2. Ctrl+Shift+I -&gt; Network.\n3. Type '/api/' in filter.\n4. Send a chat message.\n5. Copy the &apos;authorization&apos; header value.</string>
     <string name="btn_open_login">Open Login</string>
     <string name="btn_close">Close</string>
 
