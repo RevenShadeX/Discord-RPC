@@ -94,7 +94,7 @@ fun PresencePreview(
 
     Card(
         modifier = Modifier.fillMaxWidth(),
-        colors = CardDefaults.cardColors(containerColor = Color(0xFF1E1F22)), // Discord Card Dark
+        colors = CardDefaults.cardColors(containerColor = DiscordDarkSecondary), // Discord Card Dark
         shape = RoundedCornerShape(8.dp)
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
@@ -136,7 +136,7 @@ fun PresencePreview(
                                 .size(24.dp)
                                 .offset(x = 4.dp, y = 4.dp)
                                 .clip(CircleShape)
-                                .background(Color(0xFF1E1F22)) // Match card background
+                                .background(DiscordDarkSecondary) // Match card background
                                 .padding(2.dp)
                                 .clip(CircleShape)
                         )
