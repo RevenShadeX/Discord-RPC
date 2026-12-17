@@ -98,7 +98,7 @@ fun DashboardScreen(
         if (isBatteryOptimized) {
             Card(
                 modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp),
-                colors = CardDefaults.cardColors(containerColor = Color(0xFF432B2B)),
+                colors = CardDefaults.cardColors(containerColor = Color(0xFF2D111D)),
                 onClick = {
                     try {
                         val intent = Intent(android.provider.Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS)
@@ -124,7 +124,7 @@ fun DashboardScreen(
         if (!isNetworkAvailable) {
             Card(
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp, start = 16.dp, end = 16.dp),
-                colors = CardDefaults.cardColors(containerColor = Color(0xFF432B2B))
+                colors = CardDefaults.cardColors(containerColor = Color(0xFF2D111D))
             ) {
                 Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
                     Icon(Icons.Default.Warning, contentDescription = null, tint = DiscordRed)
@@ -188,7 +188,7 @@ fun DashboardScreen(
                 
                 // 1. Draw Background Circle (Discord Dark Grey)
                 drawCircle(
-                    color = Color(0xFF2F3136),
+                    color = DiscordDarkSecondary,
                     radius = radius,
                     center = androidx.compose.ui.geometry.Offset(cx, cy)
                 )
